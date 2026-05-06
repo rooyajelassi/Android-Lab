@@ -1,0 +1,186 @@
+<resources>
+    <string name="app_name">Tunisia Heritage Quest</string>
+    <string name="splash_tagline">Discover Tunisia’s Islamic Heritage</string>
+
+    <string name="main_menu_title">Main Menu</string>
+    <string name="start_game">Start Game</string>
+
+    <string name="category_title">Choose Category</string>
+    <string name="category_islamic">Islamic Heritage</string>
+    <string name="back">Back</string>
+
+    <string name="difficulty_title">Select Difficulty</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+
+    <string name="question_count">Question %1$d of %2$d</string>
+    <string name="time_left">Time left: %1$d s</string>
+    <string name="wrong_answer">Wrong answer. Try again!</string>
+    <string name="skip">Skip</string>
+
+    <string name="result_title">Results</string>
+    <string name="result_score">Score: %1$d / %2$d</string>
+    <string name="result_percent">Percentage: %1$d%%</string>
+    <string name="result_message">Good effort! Keep exploring Tunisia.</string>
+    <string name="play_again">Play Again</string>
+
+    <!-- Islamic Heritage Questions -->
+    <string name="q1_text">Identify this monument.</string>
+    <string name="q1_op1">Great Mosque of Kairouan</string>
+    <string name="q1_op2">Zitouna Mosque</string>
+    <string name="q1_op3">Sidi Mahrez Mosque</string>
+    <string name="q1_op4">Mosque of the Barber</string>
+    <string name="q1_fact">Oldest Muslim place of worship in the Maghreb (670 AD).</string>
+
+    <string name="q2_text">Identify this monument.</string>
+    <string name="q2_op1">Great Mosque of Sousse</string>
+    <string name="q2_op2">Zitouna Mosque</string>
+    <string name="q2_op3">Kasbah Mosque</string>
+    <string name="q2_op4">Great Mosque of Mahdia</string>
+    <string name="q2_fact">Center of Islamic learning for centuries.</string>
+
+    <string name="q3_text">Identify this monument.</string>
+    <string name="q3_op1">Mosque of the Barber</string>
+    <string name="q3_op2">Great Mosque of Sfax</string>
+    <string name="q3_op3">Sidi Mahrez Mosque</string>
+    <string name="q3_op4">Zitouna Mosque</string>
+    <string name="q3_fact">Known as the “Mosque of the Sidi of Tunis”.</string>
+
+    <string name="q4_text">Identify this monument.</string>
+    <string name="q4_op1">Ribat of Monastir</string>
+    <string name="q4_op2">Ribat of Sousse</string>
+    <string name="q4_op3">Kasbah of Tunis</string>
+    <string name="q4_op4">Dar Hussein</string>
+    <string name="q4_fact">One of the oldest ribats in North Africa.</string>
+
+    <string name="q5_text">Identify this monument.</string>
+    <string name="q5_op1">Great Mosque of Mahdia</string>
+    <string name="q5_op2">Great Mosque of Sfax</string>
+    <string name="q5_op3">Zitouna Mosque</string>
+    <string name="q5_op4">Mosque of the Barber</string>
+    <string name="q5_fact">Built in Kairouan, it houses a relic of the Prophet’s beard.</string>
+
+    <string name="q6_text">Identify this monument.</string>
+    <string name="q6_op1">Great Mosque of Kairouan</string>
+    <string name="q6_op2">Great Mosque of Sousse</string>
+    <string name="q6_op3">Kasbah Mosque</string>
+    <string name="q6_op4">Sidi Bou Said Mosque</string>
+    <string name="q6_fact">A coastal fortress‑mosque from the 9th century.</string>
+
+    <string name="q7_text">Identify this monument.</string>
+    <string name="q7_op1">Zitouna Mosque</string>
+    <string name="q7_op2">Great Mosque of Sfax</string>
+    <string name="q7_op3">Kasbah Mosque of Tunis</string>
+    <string name="q7_op4">Great Mosque of Mahdia</string>
+    <string name="q7_fact">Located in the Kasbah of Tunis, built by the Hafsids.</string>
+
+    <string name="q8_text">Identify this monument.</string>
+    <string name="q8_op1">Great Mosque of Mahdia</string>
+    <string name="q8_op2">Great Mosque of Sousse</string>
+    <string name="q8_op3">Zitouna Mosque</string>
+    <string name="q8_op4">Mosque of the Barber</string>
+    <string name="q8_fact">Founded by the Fatimids in the 10th century.</string>
+
+    <string name="q9_text">Identify this monument.</string>
+    <string name="q9_op1">Madrasa El Bachia</string>
+    <string name="q9_op2">Madrasa Slimania</string>
+    <string name="q9_op3">Madrasa Mouradiyya</string>
+    <string name="q9_op4">Madrasa Bir Lahjar</string>
+    <string name="q9_fact">It was built by Ali Pasha in memory of his son Suleiman and features a distinct Ottoman porch.</string>
+
+    <string name="q10_text">Identify this monument.</string>
+    <string name="q10_op1">Great Mosque of Sfax</string>
+    <string name="q10_op2">Great Mosque of Kairouan</string>
+    <string name="q10_op3">Zitouna Mosque</string>
+    <string name="q10_op4">Bardo Mosque</string>
+    <string name="q10_fact">Historic mosque in the Bardo district of Tunis.</string>
+
+    <string name="q11_text">Identify this monument.</string>
+    <string name="q11_op1">Sidi Bou Said Mosque</string>
+    <string name="q11_op2">Great Mosque of Mahdia</string>
+    <string name="q11_op3">Zitouna Mosque</string>
+    <string name="q11_op4">Kasbah Mosque</string>
+    <string name="q11_fact">Located in the blue‑and‑white village near Tunis.</string>
+
+    <string name="q12_text">Identify this monument.</string>
+    <string name="q12_op1">Dar Hussein</string>
+    <string name="q12_op2">Great Mosque of Sfax</string>
+    <string name="q12_op3">Zawiya of Sidi Qasim al‑Jalizi</string>
+    <string name="q12_op4">Mosque of the Barber</string>
+    <string name="q12_fact">Ottoman‑era mausoleum known for ceramic decoration.</string>
+
+    <string name="q13_text">Identify this monument.</string>
+    <string name="q13_op1">Sousse Ribat</string>
+    <string name="q13_op2">Bab Al‑Jalladin Gate, Kairouan</string>
+    <string name="q13_op3">Bab Bhar Gate, Tunis</string>
+    <string name="q13_op4">Great Mosque of Sfax</string>
+    <string name="q13_fact">Historic gate leading into Kairouan’s medina.</string>
+
+    <string name="q14_text">Identify this monument.</string>
+    <string name="q14_op1">Ribat of Sousse</string>
+    <string name="q14_op2">Ribat of Monastir</string>
+    <string name="q14_op3">Kasbah of Tunis</string>
+    <string name="q14_op4">Great Mosque of Mahdia</string>
+    <string name="q14_fact">A UNESCO‑listed coastal fortress in Sousse.</string>
+
+
+    <string name="q15_text">Identify this monument.</string>
+    <string name="q15_op1">Madrasa El Bachia</string>
+    <string name="q15_op2">Madrasa Slimania</string>
+    <string name="q15_op3">Madrasa Bir Lahjar</string>
+    <string name="q15_op4">Madrasa Mouradiyya</string>
+    <string name="q15_fact">This madrasa features a stunning courtyard and currently serves as a cultural center in the Medina.</string>
+
+
+    <string name="splash_icon_desc">Roman column icon</string>
+
+
+
+    <string name="category_roman">Roman Heritage</string>
+    <string name="category_punic">Punic &amp; Pre‑Roman</string>
+    <string name="category_modern">Modern Heritage</string>
+    <string name="category_natural">Natural &amp; Mixed Sites</string>
+    <string name="category_cities">Cities</string>
+    <string name="category_coming_soon">Coming soon</string>
+
+
+    <string name="correct_answer">Correct answer: %1$s</string>
+
+
+
+
+    <string name="start_quiz">Start Quiz</string>
+    <string name="menu_sites">Sites</string>
+    <string name="menu_mastery">Mastery</string>
+    <string name="menu_streak">Streak</string>
+
+
+    <string name="diff_easy_desc">Famous landmarks</string>
+    <string name="diff_easy_time">15 seconds per question</string>
+    <string name="diff_medium_desc">Historical sites</string>
+    <string name="diff_medium_time">20 seconds per question</string>
+    <string name="diff_hard_desc">Archaeological details</string>
+    <string name="diff_hard_time">15 seconds, no hints</string>
+
+    <string name="game_options">Game Options</string>
+    <string name="option_timer">Timer Enabled</string>
+    <string name="option_sound">Sound Effects</string>
+    <string name="option_haptic">Haptic Feedback</string>
+    <string name="play">Play</string>
+
+    <string name="submit_answer">Submit Answer</string>
+    <string name="source_wiki">Source: Wiki</string>
+    <string name="correct_points">Correct! +10 points</string>
+    <string name="incorrect">Incorrect!</string>
+
+    <string name="category_questions">%1$s questions</string>
+
+    <string name="splash_arabic_title">تونس</string>
+
+    <string name="settings">Settings</string>
+    <string name="option_dark_mode">Dark Mode</string>
+
+
+    <!-- Questions (q1...q15) remain the same as before -->
+</resources>
